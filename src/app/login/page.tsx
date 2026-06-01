@@ -8,7 +8,7 @@ export default async function LoginPage({
   const params = await searchParams;
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#050505] relative overflow-hidden selection:bg-blue-500/30">
+    <div className="flex min-h-screen items-center justify-center bg-transparent relative overflow-hidden selection:bg-blue-500/30">
       {/* Dynamic Background Effects */}
       <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] bg-blue-600/10 blur-[160px] rounded-full animate-pulse" />
       <div className="absolute bottom-[-20%] right-[-10%] w-[60%] h-[60%] bg-purple-600/10 blur-[160px] rounded-full animate-pulse [animation-delay:2s]" />

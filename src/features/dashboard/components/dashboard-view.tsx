@@ -9,7 +9,7 @@ interface DashboardViewProps {
 
 export function DashboardView({ email = "User", userId }: DashboardViewProps) {
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-white relative overflow-hidden">
+    <div className="min-h-screen bg-transparent text-white relative overflow-hidden">
       {/* Decorative background elements */}
       <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-blue-600/10 blur-[150px] rounded-full -z-10" />
       <div className="absolute bottom-0 left-0 w-[50%] h-[50%] bg-purple-600/10 blur-[150px] rounded-full -z-10" />
@@ -43,7 +43,7 @@ export function DashboardView({ email = "User", userId }: DashboardViewProps) {
             </span>
           </h1>
           <p className="text-gray-400">
-            Here's an overview of your account information.
+            Here&apos;s an overview of your account information.
           </p>
         </div>
 

@@ -11,7 +11,7 @@ export default async function DashboardPage() {
   }
 
   const { claims } = data;
-  const email = (claims as any).email as string | undefined;
+  const email = claims?.email as string | undefined;
 
-  return <DashboardView email={email} userId={claims.sub} />;
+  return <DashboardView email={email} userId={claims?.sub} />;
 }
